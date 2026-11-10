@@ -23,3 +23,5 @@ Format (Leetcode Question No.) Question Name (Company)
 - (3886) Sum of Sortable Integers
 - (3863) Minimum Operations to Sort a String
 - (453) Minimum Moves to Equal Array Elements
+- (462) Minimum Moves to Equal Array Elements II
+- (3693) Climbing Stairs II
