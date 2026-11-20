@@ -25,3 +25,4 @@ Format (Leetcode Question No.) Question Name (Company)
 - (453) Minimum Moves to Equal Array Elements
 - (462) Minimum Moves to Equal Array Elements II
 - (3693) Climbing Stairs II
+- (3041) Maximum Consecutive Elements in An Array After Modification
