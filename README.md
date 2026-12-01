@@ -27,3 +27,5 @@ Format (Leetcode Question No.) Question Name (Company)
 - (3693) Climbing Stairs II
 - (3041) Maximum Consecutive Elements in An Array After Modification
 - (3411) Maximum Subarray with Equal Products
+- (3946) Maximum Number of Items from Sale I
+- (1201) Ugly Number III 
