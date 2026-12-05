@@ -30,3 +30,4 @@ Format (Leetcode Question No.) Question Name (Company)
 - (3946) Maximum Number of Items from Sale I
 - (1201) Ugly Number III 
 - (1203) Sort Items by Groups Respecting Dependencies
+- (3561) Resulting String after Adjacent Removals
