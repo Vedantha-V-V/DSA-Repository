@@ -32,3 +32,4 @@ Format (Leetcode Question No.) Question Name (Company)
 - (1203) Sort Items by Groups Respecting Dependencies
 - (3561) Resulting String after Adjacent Removals
 - (2086) Minimum Number of Food Buckets to Feed the Hamsters
+- (2256) Minimum Average Difference
