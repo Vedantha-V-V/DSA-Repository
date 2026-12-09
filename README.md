@@ -33,3 +33,4 @@ Format (Leetcode Question No.) Question Name (Company)
 - (3561) Resulting String after Adjacent Removals
 - (2086) Minimum Number of Food Buckets to Feed the Hamsters
 - (2256) Minimum Average Difference
+- (2301) Match Substring After Replacement
