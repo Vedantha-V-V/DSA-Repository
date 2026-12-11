@@ -4,7 +4,7 @@ Repository to refer solved DSA Questions and Patterns in Python.
 
 ## Leetcode Questions
 
-Format (Leetcode Question No.) Question Name (Company)
+Format (Leetcode Question No.) Question Name (Difficulty) (Company)
 
 ---
 - (688) Knight Probability (Emerson)
@@ -31,6 +31,7 @@ Format (Leetcode Question No.) Question Name (Company)
 - (1201) Ugly Number III 
 - (1203) Sort Items by Groups Respecting Dependencies
 - (3561) Resulting String after Adjacent Removals
-- (2086) Minimum Number of Food Buckets to Feed the Hamsters
-- (2256) Minimum Average Difference
-- (2301) Match Substring After Replacement
+- (2086) Minimum Number of Food Buckets to Feed the Hamsters (Medium)
+- (2256) Minimum Average Difference (Medium)
+- (2301) Match Substring After Replacement (Hard)
+- (3983) Subsequence After One Replacement (Medium)
