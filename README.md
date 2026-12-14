@@ -36,3 +36,4 @@ Format (Leetcode Question No.) Question Name (Difficulty) (Company)
 - (2301) Match Substring After Replacement (Hard)
 - (3983) Subsequence After One Replacement (Medium)
 - (3732) Maximum Product of Three Elements After One Replacement (Medium)
+- (2088) Count Fertile Pyramids in a Land
